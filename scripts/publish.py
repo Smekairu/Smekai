@@ -323,12 +323,14 @@ def refresh_max_views(book,now):
             data=http(base+'/messages?'+query,headers={'Authorization':token})
         except Exception as exc:
             print('MAX: статистика недоступна',type(exc).__name__);return
+        measured_at = datetime.now(MSK)
         for msg in data.get('messages',[]):
             mid=(msg.get('body') or {}).get('mid')
             views=(msg.get('stat') or {}).get('views')
-            if mid in targets and isinstance(views,int):
-                targets[mid].update(views=views,views_at=now.isoformat(timespec='seconds'))
-        for mid in batch:targets[mid]['sample_day']=day
+            if mid in batch and type(views) is int and views >= 0:
+                targets[mid].update(views=views,
+                                    views_at=measured_at.isoformat(timespec='seconds'),
+                                    sample_day=measured_at.date().isoformat())
         save_json(DELIVERY,book)
 
 def check_telegram():

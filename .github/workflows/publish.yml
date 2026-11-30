@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths: ['posts/**', 'scripts/publish.py', '.github/workflows/publish.yml']
   schedule:
+    - cron: "30 15,16 * * *"    # дополнительные запуски к вечернему посту и разбору (18:30 и 19:30 мск)
     - cron: "3,23,43 6-18 * * *"   # три раза в час с 09:03 до 21:43 по Москве: GitHub часть запусков пропускает
   workflow_dispatch: {}       # ручной запуск кнопкой Run workflow
 
