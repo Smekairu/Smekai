@@ -300,5 +300,20 @@
       "views_at": "2026-12-08T07:33:39+03:00",
       "sample_day": "2026-12-08"
     }
+  },
+  "2026-12-08-1830-perimetr-i-ploshchad.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-08T21:44:00+03:00",
+      "message_id": 86
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-08T21:44:03+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a256f84f1b6335",
+      "views": 1,
+      "views_at": "2026-12-08T21:44:04+03:00",
+      "sample_day": "2026-12-08"
+    }
   }
 }
