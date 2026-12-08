@@ -145,8 +145,8 @@
       "time": "2026-11-30T01:11:10+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2295cb38e1108",
       "views": 2,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     }
   },
   "2026-11-30-1830-sovet-plan-na-vecher.md": {
@@ -160,8 +160,8 @@
       "time": "2026-11-30T21:25:18+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a22db443ff5283",
       "views": 2,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     }
   },
   "2026-12-01-1830-tsya-tsya.md": {
@@ -175,16 +175,16 @@
       "time": "2026-12-02T09:09:57+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2355fc0292370",
       "views": 2,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-02T16:13:04+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a236e3207800a3",
       "views": 2,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     }
   },
   "2026-12-02-1830-zadacha-summa-stepen.md": {
@@ -198,16 +198,16 @@
       "time": "2026-12-03T10:45:16+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a23add616000b8",
       "views": 4,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-03T20:26:47+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a23cf1c6df0f43",
       "views": 4,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     }
   },
   "2026-12-03-1830-fakt-60-minut.md": {
@@ -221,8 +221,8 @@
       "time": "2026-12-03T20:26:52+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a23cf1d8db4114",
       "views": 4,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     }
   },
   "2026-12-04-1830-viktorina-belyak.md": {
@@ -236,16 +236,16 @@
       "time": "2026-12-04T18:40:37+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a241b6edf1128a",
       "views": 3,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-05T01:41:39+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2433864f7162b",
       "views": 3,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     }
   },
   "2026-12-05-1830-igra-balda.md": {
@@ -259,8 +259,8 @@
       "time": "2026-12-06T01:21:24+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2484c38954c93",
       "views": 3,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     }
   },
   "2026-12-06-1830-zadacha-nedeli-stranicy.md": {
@@ -273,17 +273,17 @@
       "status": "sent",
       "time": "2026-12-07T01:23:50+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a24d74ccd54357",
-      "views": 1,
-      "views_at": "2026-12-07T01:23:51+03:00",
-      "sample_day": "2026-12-07"
+      "views": 3,
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-07T21:30:55+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a251c5eb027a34",
-      "views": 1,
-      "views_at": "2026-12-07T21:31:01+03:00",
-      "sample_day": "2026-12-07"
+      "views": 3,
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     }
   },
   "2026-12-07-1830-sovet-nastoyashchie-oshibki.md": {
@@ -296,9 +296,9 @@
       "status": "sent",
       "time": "2026-12-07T21:31:01+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a251c602130af5",
-      "views": 1,
-      "views_at": "2026-12-07T21:31:01+03:00",
-      "sample_day": "2026-12-07"
+      "views": 3,
+      "views_at": "2026-12-08T07:33:39+03:00",
+      "sample_day": "2026-12-08"
     }
   }
 }
