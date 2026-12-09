@@ -323,5 +323,20 @@
       "views_at": "2026-12-09T04:24:08+03:00",
       "sample_day": "2026-12-09"
     }
+  },
+  "2026-12-09-1830-zadacha-varezhki.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-09T22:59:21+03:00",
+      "message_id": 87
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-09T22:59:25+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a25c63aae8078e",
+      "views": 1,
+      "views_at": "2026-12-09T22:59:26+03:00",
+      "sample_day": "2026-12-09"
+    }
   }
 }
