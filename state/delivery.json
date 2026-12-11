@@ -198,16 +198,16 @@
       "time": "2026-12-03T10:45:16+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a23add616000b8",
       "views": 4,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-03T20:26:47+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a23cf1c6df0f43",
       "views": 4,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     }
   },
   "2026-12-03-1830-fakt-60-minut.md": {
@@ -221,8 +221,8 @@
       "time": "2026-12-03T20:26:52+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a23cf1d8db4114",
       "views": 4,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     }
   },
   "2026-12-04-1830-viktorina-belyak.md": {
@@ -236,16 +236,16 @@
       "time": "2026-12-04T18:40:37+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a241b6edf1128a",
       "views": 3,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-05T01:41:39+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2433864f7162b",
       "views": 3,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     }
   },
   "2026-12-05-1830-igra-balda.md": {
@@ -259,8 +259,8 @@
       "time": "2026-12-06T01:21:24+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2484c38954c93",
       "views": 3,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     }
   },
   "2026-12-06-1830-zadacha-nedeli-stranicy.md": {
@@ -274,16 +274,16 @@
       "time": "2026-12-07T01:23:50+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a24d74ccd54357",
       "views": 3,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-07T21:30:55+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a251c5eb027a34",
       "views": 3,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     }
   },
   "2026-12-07-1830-sovet-nastoyashchie-oshibki.md": {
@@ -297,8 +297,8 @@
       "time": "2026-12-07T21:31:01+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a251c602130af5",
       "views": 3,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     }
   },
   "2026-12-08-1830-perimetr-i-ploshchad.md": {
@@ -312,16 +312,16 @@
       "time": "2026-12-08T21:44:03+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a256f84f1b6335",
       "views": 3,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-09T04:24:08+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a25866967a202e",
       "views": 2,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     }
   },
   "2026-12-09-1830-zadacha-varezhki.md": {
@@ -335,16 +335,16 @@
       "time": "2026-12-09T22:59:25+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a25c63aae8078e",
       "views": 2,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-10T08:54:06+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a25e841d203bfe",
       "views": 2,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     }
   },
   "2026-12-10-1830-fakt-par-izo-rta.md": {
@@ -357,9 +357,24 @@
       "status": "sent",
       "time": "2026-12-11T00:58:37+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a261f7289d4e27",
+      "views": 3,
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
+    }
+  },
+  "2026-12-11-1830-viktorina-turgenev.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-12T01:54:17+03:00",
+      "message_id": 89
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-12T01:54:19+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a26750841a64b4",
       "views": 1,
-      "views_at": "2026-12-11T00:58:38+03:00",
-      "sample_day": "2026-12-11"
+      "views_at": "2026-12-12T01:54:20+03:00",
+      "sample_day": "2026-12-12"
     }
   }
 }
