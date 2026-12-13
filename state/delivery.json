@@ -399,5 +399,20 @@
       "views_at": "2026-12-13T00:36:10+03:00",
       "sample_day": "2026-12-13"
     }
+  },
+  "2026-12-13-1830-lev-s-9-klassa.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-13T23:56:09+03:00",
+      "message_id": 91
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-13T23:56:13+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a2713119917274",
+      "views": 1,
+      "views_at": "2026-12-13T23:56:13+03:00",
+      "sample_day": "2026-12-13"
+    }
   }
 }
