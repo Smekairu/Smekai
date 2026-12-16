@@ -282,8 +282,8 @@
       "time": "2026-12-07T21:30:55+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a251c5eb027a34",
       "views": 4,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     }
   },
   "2026-12-07-1830-sovet-nastoyashchie-oshibki.md": {
@@ -297,8 +297,8 @@
       "time": "2026-12-07T21:31:01+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a251c602130af5",
       "views": 4,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     }
   },
   "2026-12-08-1830-perimetr-i-ploshchad.md": {
@@ -312,16 +312,16 @@
       "time": "2026-12-08T21:44:03+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a256f84f1b6335",
       "views": 4,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-09T04:24:08+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a25866967a202e",
       "views": 3,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     }
   },
   "2026-12-09-1830-zadacha-varezhki.md": {
@@ -335,16 +335,16 @@
       "time": "2026-12-09T22:59:25+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a25c63aae8078e",
       "views": 3,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-10T08:54:06+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a25e841d203bfe",
       "views": 3,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     }
   },
   "2026-12-10-1830-fakt-par-izo-rta.md": {
@@ -358,8 +358,8 @@
       "time": "2026-12-11T00:58:37+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a261f7289d4e27",
       "views": 4,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     }
   },
   "2026-12-11-1830-viktorina-turgenev.md": {
@@ -373,16 +373,16 @@
       "time": "2026-12-12T01:54:19+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a26750841a64b4",
       "views": 4,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-12T10:48:28+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2693986e337e1",
       "views": 4,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     }
   },
   "2026-12-12-1830-igra-chto-izmenilos.md": {
@@ -396,8 +396,8 @@
       "time": "2026-12-13T00:36:09+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a26c2f4f8355c8",
       "views": 4,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     }
   },
   "2026-12-13-1830-lev-s-9-klassa.md": {
@@ -411,8 +411,8 @@
       "time": "2026-12-13T23:56:13+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2713119917274",
       "views": 4,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     }
   },
   "2026-12-14-1830-sovet-po-shagam.md": {
@@ -425,9 +425,24 @@
       "status": "sent",
       "time": "2026-12-15T03:37:15+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a27721d20d5347",
+      "views": 3,
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
+    }
+  },
+  "2026-12-15-1830-sledy-zayca.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-16T04:55:25+03:00",
+      "message_id": 93
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-16T04:55:28+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a27c8fcbf478b2",
       "views": 1,
-      "views_at": "2026-12-15T03:37:15+03:00",
-      "sample_day": "2026-12-15"
+      "views_at": "2026-12-16T04:55:29+03:00",
+      "sample_day": "2026-12-16"
     }
   }
 }
