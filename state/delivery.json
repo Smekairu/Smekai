@@ -452,5 +452,20 @@
       "views_at": "2026-12-16T10:26:51+03:00",
       "sample_day": "2026-12-16"
     }
+  },
+  "2026-12-16-1830-zadacha-snegoviki.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-16T19:42:58+03:00",
+      "message_id": 94
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-16T19:43:01+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a27fbc5ecb5f57",
+      "views": 1,
+      "views_at": "2026-12-16T19:43:02+03:00",
+      "sample_day": "2026-12-16"
+    }
   }
 }
