@@ -475,5 +475,20 @@
       "views_at": "2026-12-17T01:43:38+03:00",
       "sample_day": "2026-12-17"
     }
+  },
+  "2026-12-17-1830-fakt-korotkiy-den.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-17T21:02:41+03:00",
+      "message_id": 95
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-17T21:02:44+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a2852bb8934689",
+      "views": 1,
+      "views_at": "2026-12-17T21:02:45+03:00",
+      "sample_day": "2026-12-17"
+    }
   }
 }
