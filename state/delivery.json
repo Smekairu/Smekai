@@ -527,6 +527,14 @@
       "views": 1,
       "views_at": "2026-12-19T19:01:54+03:00",
       "sample_day": "2026-12-19"
+    },
+    "max_answer": {
+      "status": "sent",
+      "time": "2026-12-19T22:14:06+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a28fb9c4c235a8",
+      "views": 1,
+      "views_at": "2026-12-19T22:14:06+03:00",
+      "sample_day": "2026-12-19"
     }
   }
 }
