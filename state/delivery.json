@@ -513,5 +513,20 @@
       "views_at": "2026-12-19T00:17:21+03:00",
       "sample_day": "2026-12-19"
     }
+  },
+  "2026-12-19-1830-igra-sobery-24.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-19T19:01:50+03:00",
+      "message_id": 97
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-19T19:01:53+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a28f09cc57059c",
+      "views": 1,
+      "views_at": "2026-12-19T19:01:54+03:00",
+      "sample_day": "2026-12-19"
+    }
   }
 }
