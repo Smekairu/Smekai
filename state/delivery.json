@@ -536,5 +536,20 @@
       "views_at": "2026-12-20T14:39:57+03:00",
       "sample_day": "2026-12-20"
     }
+  },
+  "2026-12-20-1830-zadacha-nedeli-domino.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-20T19:18:21+03:00",
+      "message_id": 98
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-20T19:18:24+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a2943f446f493a",
+      "views": 1,
+      "views_at": "2026-12-20T19:18:24+03:00",
+      "sample_day": "2026-12-20"
+    }
   }
 }
