@@ -396,8 +396,8 @@
       "time": "2026-12-13T00:36:09+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a26c2f4f8355c8",
       "views": 4,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     }
   },
   "2026-12-13-1830-lev-s-9-klassa.md": {
@@ -411,8 +411,8 @@
       "time": "2026-12-13T23:56:13+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2713119917274",
       "views": 4,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     }
   },
   "2026-12-14-1830-sovet-po-shagam.md": {
@@ -426,8 +426,8 @@
       "time": "2026-12-15T03:37:15+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a27721d20d5347",
       "views": 3,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     }
   },
   "2026-12-15-1830-sledy-zayca.md": {
@@ -441,16 +441,16 @@
       "time": "2026-12-16T04:55:28+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a27c8fcbf478b2",
       "views": 3,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-16T10:26:48+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a27dbf236109c1",
       "views": 2,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     }
   },
   "2026-12-16-1830-zadacha-snegoviki.md": {
@@ -464,16 +464,16 @@
       "time": "2026-12-16T19:43:01+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a27fbc5ecb5f57",
       "views": 4,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-17T01:43:37+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2810681be7bfa",
       "views": 3,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     }
   },
   "2026-12-17-1830-fakt-korotkiy-den.md": {
@@ -487,8 +487,8 @@
       "time": "2026-12-17T21:02:44+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2852bb8934689",
       "views": 1,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     }
   },
   "2026-12-18-1830-viktorina-snegir.md": {
@@ -502,16 +502,16 @@
       "time": "2026-12-18T20:29:46+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a28a33e6021f7f",
       "views": 3,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-18T22:57:35+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a28abb3abb14fa",
       "views": 3,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     }
   },
   "2026-12-19-1830-igra-sobery-24.md": {
@@ -524,17 +524,17 @@
       "status": "sent",
       "time": "2026-12-19T19:01:53+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a28f09cc57059c",
-      "views": 2,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views": 3,
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-19T22:14:06+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a28fb9c4c235a8",
-      "views": 2,
-      "views_at": "2026-12-20T14:39:57+03:00",
-      "sample_day": "2026-12-20"
+      "views": 3,
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     }
   },
   "2026-12-20-1830-zadacha-nedeli-domino.md": {
@@ -547,17 +547,17 @@
       "status": "sent",
       "time": "2026-12-20T19:18:24+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a2943f446f493a",
-      "views": 1,
-      "views_at": "2026-12-20T19:18:24+03:00",
-      "sample_day": "2026-12-20"
+      "views": 4,
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     },
     "max_answer": {
       "status": "sent",
       "time": "2026-12-20T22:28:15+03:00",
       "message_id": "mid.ffffb7e08c79c52c01a294ed1727147d",
-      "views": 1,
-      "views_at": "2026-12-20T22:28:16+03:00",
-      "sample_day": "2026-12-20"
+      "views": 4,
+      "views_at": "2026-12-21T17:17:25+03:00",
+      "sample_day": "2026-12-21"
     }
   }
 }
