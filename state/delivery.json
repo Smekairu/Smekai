@@ -574,5 +574,20 @@
       "views_at": "2026-12-22T01:07:28+03:00",
       "sample_day": "2026-12-22"
     }
+  },
+  "2026-12-22-1830-el-ili-sosna.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-22T23:00:13+03:00",
+      "message_id": 100
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-22T23:00:17+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a29f57207e7e1f",
+      "views": 1,
+      "views_at": "2026-12-22T23:00:17+03:00",
+      "sample_day": "2026-12-22"
+    }
   }
 }
