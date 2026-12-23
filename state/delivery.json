@@ -597,5 +597,20 @@
       "views_at": "2026-12-23T16:08:07+03:00",
       "sample_day": "2026-12-23"
     }
+  },
+  "2026-12-23-1830-zadacha-doroga-v-gorod.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-23T22:37:51+03:00",
+      "message_id": 101
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-23T22:37:54+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a2a468fef73129",
+      "views": 1,
+      "views_at": "2026-12-23T22:37:54+03:00",
+      "sample_day": "2026-12-23"
+    }
   }
 }
