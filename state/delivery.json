@@ -635,5 +635,20 @@
       "views_at": "2026-12-25T16:05:16+03:00",
       "sample_day": "2026-12-25"
     }
+  },
+  "2026-12-25-1830-viktorina-novogodnyaya.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-25T22:21:29+03:00",
+      "message_id": 103
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-25T22:21:32+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a2aea6bc061a32",
+      "views": 1,
+      "views_at": "2026-12-25T22:21:33+03:00",
+      "sample_day": "2026-12-25"
+    }
   }
 }
