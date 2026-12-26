@@ -658,5 +658,20 @@
       "views_at": "2026-12-26T15:28:05+03:00",
       "sample_day": "2026-12-26"
     }
+  },
+  "2026-12-26-1830-igra-meshok-deda-moroza.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-26T20:49:58+03:00",
+      "message_id": 104
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-26T20:50:00+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a2b3794c8e1226",
+      "views": 1,
+      "views_at": "2026-12-26T20:50:01+03:00",
+      "sample_day": "2026-12-26"
+    }
   }
 }
