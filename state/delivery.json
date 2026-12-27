@@ -673,5 +673,20 @@
       "views_at": "2026-12-27T00:24:37+03:00",
       "sample_day": "2026-12-27"
     }
+  },
+  "2026-12-27-1830-smekai-v-prazdniki.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-27T21:17:40+03:00",
+      "message_id": 105
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-27T21:17:42+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a2b8b904183b4b",
+      "views": 1,
+      "views_at": "2026-12-27T21:17:43+03:00",
+      "sample_day": "2026-12-27"
+    }
   }
 }
