@@ -688,5 +688,20 @@
       "views_at": "2026-12-28T01:26:10+03:00",
       "sample_day": "2026-12-28"
     }
+  },
+  "2026-12-28-1830-sovet-bez-uchebnikov.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-28T18:38:18+03:00",
+      "message_id": 106
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-28T18:38:22+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a2bd4d7f2734dd",
+      "views": 1,
+      "views_at": "2026-12-28T18:38:22+03:00",
+      "sample_day": "2026-12-28"
+    }
   }
 }
