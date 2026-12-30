@@ -726,5 +726,20 @@
       "views_at": "2026-12-30T16:41:52+03:00",
       "sample_day": "2026-12-30"
     }
+  },
+  "2026-12-30-1830-zadacha-shary-otkrytki.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-30T23:26:16+03:00",
+      "message_id": 108
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-30T23:26:19+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a2c8a1d7a15e17",
+      "views": 1,
+      "views_at": "2026-12-30T23:26:20+03:00",
+      "sample_day": "2026-12-30"
+    }
   }
 }
