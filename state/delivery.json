@@ -749,5 +749,20 @@
       "views_at": "2026-12-31T00:35:19+03:00",
       "sample_day": "2026-12-31"
     }
+  },
+  "2026-12-31-1830-fakt-novyy-god.md": {
+    "telegram": {
+      "status": "sent",
+      "time": "2026-12-31T23:47:22+03:00",
+      "message_id": 109
+    },
+    "max": {
+      "status": "sent",
+      "time": "2026-12-31T23:47:26+03:00",
+      "message_id": "mid.ffffb7e08c79c52c01a2cddb87514bc1",
+      "views": 1,
+      "views_at": "2026-12-31T23:47:26+03:00",
+      "sample_day": "2026-12-31"
+    }
   }
 }
